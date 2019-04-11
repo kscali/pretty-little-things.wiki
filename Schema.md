@@ -45,7 +45,7 @@ id  |	integer |	not null, primary key
 |   |   |
 brand | string | not null 
 |   |   |
-name | string | not null
+description | string | not null
 |   |   |
 price | float | not null
 |   |   |
