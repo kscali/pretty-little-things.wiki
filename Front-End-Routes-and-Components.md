@@ -26,10 +26,10 @@ The following routes, defined in App, will render components between NavBar and 
    * ProfileComponent
 
 */reviews/new
-  *ReviewForm
+  * ReviewForm
 
 */reviews/:reviewId
-  *reviewShow
+  * reviewShow
 
 */reviews/:reviewId/edit
-  *ReviewForm
+  * ReviewForm
