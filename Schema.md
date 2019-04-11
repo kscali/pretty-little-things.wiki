@@ -27,7 +27,6 @@ index on session_token, unique: true
 | ---         | ---       | ---    |  
 id  |	integer |	not null, primary key
 |   |   |
-
 user_id |	integer |	not null, indexed, foreign key
 |   |   |
 product_id |	integer	| not null, indexed, foreign key
@@ -58,6 +57,6 @@ category string not null
 
 
 
-***
 
-***
+
+
