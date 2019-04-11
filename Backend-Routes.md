@@ -21,8 +21,8 @@
 -GET /api/products/:id - returns product details/show page
 
 ### reviews
--POST /api/products/:id/review - posts review for a product
+-POST /api/products/:id/reviews - posts review for a product
 
--DELETE /api/products/:id/review - delete review 
+-DELETE /api/products/:id/reviews - delete review 
 
--PATCH /api/products/:id/review/:id - edit review 
+-PATCH /api/products/:id/reviews/:id - edit review 
