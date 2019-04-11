@@ -2,13 +2,9 @@
 
 ## HTML
 
-***
-
 -GET / StaticPagesController#root
 
 ## API Endpoints
-
-***
 
 ### users
 -GET /api/users/:id/profile - sends users to their profile
