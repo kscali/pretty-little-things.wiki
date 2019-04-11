@@ -31,7 +31,7 @@ user_id |	integer |	not null, indexed, foreign key
 |   |   |
 product_id |	integer	| not null, indexed, foreign key
 |   |   |
-body string 
+body | string 
 |   |   |
 created_at |	datetime | not null
 |   |   |
