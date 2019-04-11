@@ -5,3 +5,4 @@ Welcome to the Pretty Little Things wiki!
 * [Schema](https://github.com/kscali/sephora-clone/wiki/Schema)
 * [Sample State](https://github.com/kscali/sephora-clone/wiki/Sample-state)
 * [Backend Routes](https://github.com/kscali/sephora-clone/wiki/Backend-Routes)
+* [Front End Routes and Components](https://github.com/kscali/pretty-little-things/wiki/Front-End-Routes-and-Components)
