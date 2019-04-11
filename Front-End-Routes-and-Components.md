@@ -11,18 +11,25 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /
    * Main home page
+
 * /login
   * SessionForm
+
 * /signup
   * SessionForm
+
 * /products
   * ProductsIndex
   * ProductsIndexItem
+
 * /users/:userId
    * ProfileComponent
+
 */reviews/new
   *ReviewForm
+
 */reviews/:reviewId
   *reviewShow
+
 */reviews/:reviewId/edit
   *ReviewForm
