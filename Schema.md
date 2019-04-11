@@ -43,13 +43,13 @@ updated_at |	datetime | not null
 | ---         | ---       | ---    |  
 id  |	integer |	not null, primary key
 |   |   |
-brand string not null 
+brand | string | not null 
 |   |   |
-name string not null
+name | string | not null
 |   |   |
-price float not null
+price | float | not null
 |   |   |
-category string not null
+category | string | not null
 |      |      |    |  
 
 ---
