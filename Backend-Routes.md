@@ -1,19 +1,32 @@
-Backend Routes
-HTML
-GET / StaticPagesController#root
-API Endpoints
-users
-GET /api/users - returns the user information of displayed chirps and for the User Search feature
-POST /api/users - sign up
-session
-POST /api/session - log in
-DELETE /api/session - log out
-chirps
-GET /api/chirps - returns relevant chirps (filtered by data/params)
-GET /api/chirps/:id - returns chirp
-POST /api/chirps - creates a chirp
-PATCH /api/chirps/:id - edit a chirp
-DELETE /api/chirps/:id - remove a chirp
-likes
-POST /api/chirps/:chirp_id/likes - like a chirp
-DELETE /api/chirps/:chirp_id/likes - unlike a chirp
+# Backend Routes
+
+## HTML
+
+***
+
+-GET / StaticPagesController#root
+
+## API Endpoints
+
+***
+
+### users
+-GET /api/users/:id/profile - sends users to their profile
+
+-POST /api/users - sign up
+### session
+-POST /api/session - log in
+
+-DELETE /api/session - log out
+
+### products
+-GET /api/products - products home page
+
+-GET /api/products/:id - returns product details/show page
+
+### reviews
+-POST /api/products/:id/review - posts review for a product
+
+-DELETE /api/products/:id/review - delete review 
+
+-PATCH /api/products/:id/review/:id - edit review 
