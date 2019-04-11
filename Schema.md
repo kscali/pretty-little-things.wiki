@@ -3,7 +3,7 @@
 | column name |	data type |  details
 | ---         | ---       | ---    |  
 id  |	integer |	not null, primary key
-|   |   |
+|   |   | 
 username |	string |	not null, indexed
 |   |   |
 email |	string	| not null, indexed, unique
@@ -37,6 +37,7 @@ body string
 created_at |	datetime | not null
 |   |   |
 updated_at |	datetime | not null
+|      |      |    |  
 
 # Products
 | column name |	data type |  details
@@ -50,6 +51,7 @@ name string not null
 price float not null
 |   |   |
 category string not null
+|      |      |    |  
 
 ---
 -not sure if I will create a shopping cart or add one with a gem. 
