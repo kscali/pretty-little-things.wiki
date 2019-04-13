@@ -11,7 +11,7 @@
 * Products listed by name, description, price.
 
 ## 4. Shopping Cart. (04/21/2019 2 days)
-*Users can put items in shopping cart and check for items held in shopping cart. 
+* Users can put items in shopping cart and check for items held in shopping cart. 
 
 ## 5. Product reviews. (04/23/2019 2 days)
 * Logged in users can leave reviews for products.
