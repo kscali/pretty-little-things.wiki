@@ -82,7 +82,7 @@ id  |	integer |	not null, primary key
 |   |   |
 name | string | not null 
 |   |   |
-categoryId | integer | not null
+category_id | integer | not null
 |      |      |    | 
 
 # Categories
