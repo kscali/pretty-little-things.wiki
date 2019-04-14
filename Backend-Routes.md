@@ -33,3 +33,8 @@
 
 ### category
 * GET /api/category - gets all categories 
+
+### brands
+* GET /api/brands - gets all brands
+
+
