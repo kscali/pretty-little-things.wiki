@@ -7,43 +7,36 @@
       1: {
 
         id: 1,
-
-        brand: "LANEIGE",
-
-        description: "Lip Glowy Balm,
-
-        price: 15.00,
-
-        category: "Lips"
-
-      },
-
-      2: {
-
-        id: 2
-
-        brand: "DRYBAR",
-
-        description: "Flat iron",
-
-        price: 150.00,
-
-        category: "Hair"
-
-      },
-
-      3: {
-
-       id: 3
-
-        brand: "PATRICK TA",
-
-        description: "Highlighting Mist",
-
-        price: 150.00,
-
-        category: "Hair"
-
+       
+        name: "PATRICK TA",
+        
+        color: [
+          "A Dream - champagne",
+          "A Moment - bronze"
+        ],
+        
+        size: "3.4 oz / 100 mL",
+        
+        price: 52.00,
+        
+        type: "Lip",
+       
+        brandId: 2,
+        
+        whatItIs: " A luxuriously-scented, pearlescent body oil...",
+        
+        whatItDoes: "Illuminates the skin...",
+       
+        whatElseYouNeedToKnow: " This fragrant body oil contains shimmering, multifaceted pearls...",
+       
+        howToUse: [
+          "Spray onto your hands or directly onto the skin, and massage to blend.",
+          "Use all over the body for skin that’s moisturized and illuminated with a warm glow.
+        ],
+        
+        ingredients: "Water, Dimethicone, Octyldodecanol"....,
+ 
+        categoryId: 1,
       }
 
     },
@@ -54,20 +47,13 @@
 
         id: 1,
 
-        username: "Hello",
+        firstName: "Kitty",
 
-        reviewId: [1],
+        lastName: "Sassypants",
+
+        email: "kitty@cats.com"
+
         },
-
-      2: {
-
-        id: 2,
-
-        username: "sassy_face",
-
-        reviewId: []
-
-      }
 
     },
 
@@ -77,7 +63,11 @@
 
        id: 1,
 
+       title: "Great",
+
        body: "I love this lip balm",
+
+       rating: 5,
 
        userId: 1,
 
@@ -85,7 +75,40 @@
 
      }
 
-   } 
+   },
+
+    brands: {
+      1: {
+
+       id: 1
+
+       name: "DRYBAR", 
+
+       categoryId: 1
+      
+     },
+
+     2: {
+
+      id: 2
+
+      name: "PATRICK TA",
+
+      categoryId: 3
+      
+    }
+   },
+
+   category: {
+    
+     1: {
+       id: 1,
+
+       name: "LIPS",
+       
+     }
+
+    } 
 
   },
 
