@@ -4,9 +4,9 @@
 | ---         | ---       | ---    |  
 id  |	integer |	not null, primary key
 |   |   | 
-firstName |	string |	not null, indexed
+first_name |	string |	not null, indexed
 |   |   |
-lastName |	string |	not null, indexed
+last_name |	string |	not null, indexed
 |   |   |
 email |	string	| not null, indexed, 
 |       |     |  | 
