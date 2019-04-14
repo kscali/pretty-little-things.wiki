@@ -8,7 +8,7 @@
 
         id: 1,
        
-        name: "PATRICK TA",
+        name: "Major Glow Body Oil",
         
         color: [
           "A Dream - champagne",
@@ -19,7 +19,7 @@
         
         price: 52.00,
         
-        type: "Lip",
+        type: "SKIN",
        
         brandId: 2,
         
@@ -36,7 +36,7 @@
         
         ingredients: "Water, Dimethicone, Octyldodecanol"....,
  
-        categoryId: 1,
+        categoryId: 4
       }
 
     },
