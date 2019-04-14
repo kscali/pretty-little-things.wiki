@@ -4,9 +4,9 @@
 | ---         | ---       | ---    |  
 id  |	integer |	not null, primary key
 |   |   | 
-first_name |	string |	not null, indexed
+firstName |	string |	not null, indexed
 |   |   |
-last_name |	string |	not null, indexed
+lastName |	string |	not null, indexed
 |   |   |
 email |	string	| not null, indexed, 
 |       |     |  | 
@@ -29,11 +29,16 @@ index on session_token, unique: true
 | ---         | ---       | ---    |  
 id  |	integer |	not null, primary key
 |   |   |
+title  |   string
+|   |   |
+body | string 
+|   |   |
+|   |   |
+rating  |   integer
+|   |   |
 user_id |	integer |	not null, indexed, foreign key
 |   |   |
 product_id |	integer	| not null, indexed, foreign key
-|   |   |
-body | string 
 |   |   |
 created_at |	datetime | not null
 |   |   |
@@ -45,14 +50,48 @@ updated_at |	datetime | not null
 | ---         | ---       | ---    |  
 id  |	integer |	not null, primary key
 |   |   |
-brand | string | not null 
+name | string | not null 
 |   |   |
-description | string | not null
+color | text, array: true | not null 
+|   |   |
+size | string | not null
 |   |   |
 price | float | not null
 |   |   |
-category | string | not null
+type | string | not null
+|   |   |
+brand_id | integer | not null
+|   |   |
+what_it_is | text | not null
+|   |   |
+what_it_does | text | not null
+|   |   |
+what_else_you_need_to_know | text | not null
+|   |   |
+how_to_use | text, array:true | not null
+|   |   |
+ingredients | text | not null
+|   |   |
+category_id | string | not null
 |      |      |    |  
+
+# Brands
+| column name |	data type |  details
+| ---         | ---       | ---    |  
+id  |	integer |	not null, primary key
+|   |   |
+name | string | not null 
+|   |   |
+categoryId | integer | not null
+|      |      |    | 
+
+# Categories
+| column name |	data type |  details
+| ---         | ---       | ---    |  
+id  |	integer |	not null, primary key
+|   |   |
+name | string | not null 
+|   |  
 
 ---
 -not sure if I will create a shopping cart or add one with a gem. 
