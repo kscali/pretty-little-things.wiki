@@ -36,3 +36,6 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /category/:categoryType
   * categoryIndex
+
+* /brands/:brandId
+  * brandIndexItem
