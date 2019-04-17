@@ -72,7 +72,7 @@ how_to_use | text, array:true | not null
 |   |   |
 ingredients | text | not null
 |   |   |
-category_id | string | not null
+category_id | integer | not null
 |      |      |    |  
 image_url | text, array:true | not null
 
