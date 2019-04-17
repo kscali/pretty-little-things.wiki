@@ -36,7 +36,10 @@
         
         ingredients: "Water, Dimethicone, Octyldodecanol"....,
  
-        categoryId: 4
+        categoryId: 4,
+     
+        image_url: "...."
+
       }
 
     },
