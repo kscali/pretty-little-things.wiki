@@ -74,6 +74,7 @@ ingredients | text | not null
 |   |   |
 category_id | string | not null
 |      |      |    |  
+image_url | text, array:true | not null
 
 # Brands
 | column name |	data type |  details
