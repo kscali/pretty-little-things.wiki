@@ -1,4 +1,5 @@
 Welcome to the Pretty Little Things wiki!
+[Live site](https://pretty-little-things.herokuapp.com/#/)
 
 ## PrettyLittleThings design documents.
 * [MVP List](https://github.com/kscali/sephora-clone/wiki/MVP-Checklist)
